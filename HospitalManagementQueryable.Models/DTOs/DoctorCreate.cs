@@ -1,0 +1,28 @@
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace HospitalManagementQueryable.Models.DTOs
+{
+    public class DoctorCreate
+    {
+       
+        [Required]
+        [StringLength(100, MinimumLength = 4, ErrorMessage = "String Length must be inn 4 -100")]
+        public string? Name { get; set; }
+        [Required]
+        [StringLength(30, MinimumLength = 4, ErrorMessage = "string Length must be in 4-30")]
+        public string? Specialization { get; set; }
+        [Required]
+        [Range(1, int.MaxValue)]
+        public int ExperienceYears { get; set; }
+        [Required]
+        [Range(1, int.MaxValue)]
+        public int MaxDailyAppointments { get; set; }
+        [Required]
+        [StringLength(40, MinimumLength = 4, ErrorMessage = "String Length must be in 4-40")]
+        public string? ClinicLocation { get; set; }
+        [Required]
+        public DateTime? CreatedAt { get; set; }
+        [Required]
+        public DateTime? UpdatedAt { get; set; }
+    }
+}

@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="HospitalManagementQueryable.DataAccess/HospitalManagementQueryable.DataAccess.csproj" />
+  <Project Path="HospitalManagementQueryable.Interfaces/HospitalManagementQueryable.Interfaces.csproj" />
+  <Project Path="HospitalManagementQueryable.Managers/HospitalManagementQueryable.Managers.csproj" />
+  <Project Path="HospitalManagementQueryable.Models/HospitalManagementQueryable.Models.csproj" />
+  <Project Path="HospitalManagementQueryable.Services/HospitalManagementQueryable.Services.csproj" />
+  <Project Path="HospitalManagementQueryable/HospitalManagementQueryable.csproj" />
+</Solution>
